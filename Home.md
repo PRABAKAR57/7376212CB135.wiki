@@ -22,4 +22,12 @@
 
 ![Screenshot 2024-03-10 100714](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fff7b25c-fe1c-479e-96a7-69b36d9a0933)
 
-#STEP7:
+#STEP7:Create a Go module
+
+![Screenshot 2024-03-10 103526](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/99ff0e9e-4f21-474e-8a38-2e06de2b13cf)
+
+#STEP8:Call your code from another module
+
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/003fbc67-be9a-47f9-a23f-f30e30bcb080)
+
+#STEP9:
