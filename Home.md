@@ -22,35 +22,36 @@
 
 ![Screenshot 2024-03-10 100714](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fff7b25c-fe1c-479e-96a7-69b36d9a0933)
 
-#STEP7:Create a Go module
+#STEP7:Create the programs for Loops/Iterations/Flow Control
+
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/210b819a-7739-4a94-8905-a760d943b258)
+
+#STEP8:Create a Go module
 
 ![Screenshot 2024-03-10 103526](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/99ff0e9e-4f21-474e-8a38-2e06de2b13cf)
 
-#STEP8:Call your code from another module
+#STEP9:Create the program for accessing the external module
 
 ![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/003fbc67-be9a-47f9-a23f-f30e30bcb080)
 
-#STEP9:Create a simple HTTP server using GO
+#STEP10:Create a simple HTTP server using GO
 
 ![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/dc46fc2c-0f7c-4507-a9c1-2d2c9e394f1d)
 
 ![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/82a6cdc9-c83f-4a58-abc0-5415d88160f5)
 
-#STEP10:Size of Docker images
+#STEP11:Create the Size of Docker images
 
 ![last 1](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/d982c0a7-fad4-462a-aefe-5268883fcb4f)
 
-#STEP11:Create Docker Images in Docker Desktop
+#STEP12:Create Docker Images in Docker Desktop
 
 ![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/15744b48-2c24-49ac-8b8e-d20c9c753e5a)
 
-#STEP12:Pushing in Docker Hub
+#STEP13:Pushing in Docker Hub
 
 ![last 2](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/bec70b5d-5e6f-474c-bfdb-64fcd7de6b67)
 
-#STEP13:Create the programs for Loops/Iterations/Flow Control
-
-![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/210b819a-7739-4a94-8905-a760d943b258)
 
 
 
