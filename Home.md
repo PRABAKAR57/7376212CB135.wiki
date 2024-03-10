@@ -30,4 +30,9 @@
 
 ![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/003fbc67-be9a-47f9-a23f-f30e30bcb080)
 
-#STEP9:
+#STEP9:Create a simple HTTP server using GO
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/dc46fc2c-0f7c-4507-a9c1-2d2c9e394f1d)
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/82a6cdc9-c83f-4a58-abc0-5415d88160f5)
+
+#STEP10:
+
