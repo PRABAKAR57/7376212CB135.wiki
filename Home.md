@@ -16,4 +16,10 @@
 
 #STEP5: Install DockerDesktop and create an account
 
-#STEP6:
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fa89bfd7-d548-4601-8ac4-243b47f36c76)
+
+#STEP6:Create a Hello world program in golang
+
+![Screenshot 2024-03-10 100714](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fff7b25c-fe1c-479e-96a7-69b36d9a0933)
+
+#STEP7:
