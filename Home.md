@@ -18,7 +18,7 @@
 
 ![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fa89bfd7-d548-4601-8ac4-243b47f36c76)
 
-#STEP6:Create a Hello world program in golang
+#STEP6: Create the program for Hello-World in Golang 
 
 ![Screenshot 2024-03-10 100714](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fff7b25c-fe1c-479e-96a7-69b36d9a0933)
 
@@ -47,6 +47,10 @@
 #STEP12:Pushing in Docker Hub
 
 ![last 2](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/bec70b5d-5e6f-474c-bfdb-64fcd7de6b67)
+
+#STEP13:Create the programs for Loops/Iterations/Flow Control
+
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/210b819a-7739-4a94-8905-a760d943b258)
 
 
 
