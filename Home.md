@@ -50,6 +50,8 @@
 
 #STEP13:Pushing in Docker Hub
 
+![image](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/fec214f2-399c-4f51-8a80-72833d4b8797)
+
 ![last 2](https://github.com/PRABAKAR57/7376212CB135/assets/111855641/bec70b5d-5e6f-474c-bfdb-64fcd7de6b67)
 
 
